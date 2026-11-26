@@ -1,0 +1,14 @@
+# Ignore compilation objects
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.log
+*.out
+*.toc
+*-blx.bib
+*.run.xml
+auto/
+
+# Ignore the pdf too?
+*.pdf
